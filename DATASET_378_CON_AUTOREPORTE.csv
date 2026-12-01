@@ -1,0 +1,380 @@
+ID,TEXTO,E1,E2,E3,E4,NIVEL_ACUERDO,CLASIFICACION,AUTOREPORTE
+1,"no hay muchas mesas en mi aula, PERO SI ENTENDI LA CLASE",Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+2,"no se que dia es hoy, la clase ñeeee",Neutral,Confusion,Out of context,Out of context,Mayoría simple (2/4),Out of context,Neutral
+3,"me kede sin datos en el cel, no puede ver bien la clase",Out of context,Neutral,Out of context,Out of context,Mayoría absoluta (3/4),Out of context,Neutral
+4,estoy confundido con las definiciones,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+5,me frustra q los ejemplos de clase sean faciles y la tarea imposible,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+6,q rravia haber borrado todo sin querer,Frustration,Out of context,Frustration,Frustration,Mayoría absoluta (3/4),Frustration,Frustration
+7,ayer ganaron en el partido y todavia estoy celebrando,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+8,de donde saco ese dato?? no lo vi en ningun lado,Confusion,Neutral,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Confusion
+9,"a veces la vida pasa rapido, uno nunca decide si es lo mejor para uno, siento que no es mi carrera, pero a la vez sineto que soy muy bueno entodo, porq la vida es asi no?, uno tiene que esforzarse para conseguir algo y no necesariamente te tiene que gustar",Demotivation,Neutral,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+10,no me parecio ni bueno ni malo solo normal,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+11,"llegue tarde al curso, no estuve",Out of context,Neutral,Out of context,Out of context,Mayoría absoluta (3/4),Out of context,Neutral
+12,todo bn cumpli con lo q pedian sin mayor emocion,Neutral,Out of context,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+13,ya ni ganas me dan de entrar a las clases,Demotivation,Neutral,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+14,entendi el inicio pero al final me quede super confundido,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+15,q paso ahi?? me perdi en el paso 3,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+16,hace un frio terrible en las mañanas,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+17,estoy esperando q me depositen,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+18,mi perro esta ladrando como loco afuera,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+19,no me gusta esta encuesta,Out of context,Neutral,Out of context,Out of context,Mayoría absoluta (3/4),Out of context,Neutral
+20,estoy apagado total no me interesa participar,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+21,xd resolvi lo k pidieron y ya todo piola,Neutral,Out of context,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+22,no cargaba esta pagina pense q se habia caido,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+23,estoy pensando en viajar en diciembre,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+24,no entendi nada de la ultima parte me confundi feo,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+25,si comprendi todo bastante bien la vdd me sirvieron los ejemplos,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+26,todo chill hice la practica sin rollos,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+27,siii ya lo logre entender despues de practicar,Comprehension,Neutral,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+28,el profe hace facil de enteder las clases,Comprehension,Neutral,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+29,primero estaba un poco confundido con la formula pero ya entendi como se usa el problema es q por mas q la aplico no me cuadra el resultado y me da una impotencia terrible,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+30,hace un dia hermoso afuera para salir y yo encerrado haciendo esto q pereza la vdd ya kiero q acabe el ciclo de una vez,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+31,no tengo ganas de esforzarme en esto,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+32,al principio me daba flojera hacer la practica xq se veia larguisima y enredada pero kuando empece vi q era super logica y entendi todo el proceso sin problemas,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+33,"Que flojera aprender, mejor juego futbol, no entienso nada",Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+34,no logro conectar lo de hoy con lo de ayer,Confusion,Out of context,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Confusion
+35,al principio me costaba pero iba avanzando sin embargo borre una linea sin querer y ahora todo se malogro q rabia haber perdido todo asi,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+36,estoy confundido no se cual formula usar,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+37,"ya es hora de salida
+",Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+38,me confundi un poco con los pasos que habia que seguir,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+39,hice el trabajo y ya estuvo,Neutral,Out of context,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+40,me torci el tobillo jugando fulbito,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+41,estoy frustradisimo todo me sale al reves,Frustration,Out of context,Frustration,Frustration,Mayoría absoluta (3/4),Frustration,Frustration
+42,"si comprendi el tema, mas la ultima parte",Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+43,pense q este tema era imposible la semana pasada me tenia harto y desmotivado pero hoy dia con los graficos q pusieron por fin la capte al 100% ya no tengo ninguna duda,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+44,tranquilo nomas sin novedades,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+45,estoy mas perdido q adan en el dia de la madre,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+46,me confundi todo con los signos negativos y positivos me frustre un monton xq perdi como media hora ahi pero despues respire hondo volvi a leer la guia desde cero y por fin comprendi el procedimiento completo,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+47,xlas puras trate de acerlo me kede  picado sin poder terminar,Frustration,Out of context,Frustration,Frustration,Mayoría absoluta (3/4),Frustration,Frustration
+48,ya habia entendido como funcionaba pero actualice el programa y ahora todo da fallo me siento impotente frente a esta pantalla de porqueria,Frustration,Neutral,Frustration,Frustration,Mayoría absoluta (3/4),Frustration,Frustration
+49,hice lo q tocaba y ya me voy,Neutral,Out of context,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+50,neutral no me parecio dificil pero tampoco me emociono,Neutral,Out of context,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+51,aahhh ya entendi xq daba negativo,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+52,mi compu suena como avion cuando abro chrome,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+53,la vdd no tengo ganas de hacer nada hoy,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+54,no me sale nada de lo q pidieron q rabia de verdad,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+55,normal no tengo mucho q decir sobre esto,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+56,no me motiva nada de lo q hacemos en clase,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+57,estoy feliz por entender el tema,Comprehension,Neutral,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+58,al comienzo todo estaba claro y sencillo pero la ultima parte es imposible nadie explica bien y uno se mata intentando sin avanzar nada me siento  impotente,Frustration,Comprehension,Frustration,Frustration,Mayoría absoluta (3/4),Frustration,Neutral
+59,hoy desayune pan con chicharron estaba buenazo,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+60,no tengo animos de nada hoy solo kiero irme,Demotivation,Out of context,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+61,la clase estuvo facil y entendi todo la vdd pero no me atrapa en lo absoluto siento q estoy en piloto automatico sin ganas de participar,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+62,mi diego es mi chera,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+63,para q sirve aprender esto?? ni lo voy a usar,Demotivation,Neutral,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+64,todo en calma sin novedades,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+65,bien bacan la clase de oy se entendio todo clarito,Comprehension,Neutral,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+66,una actividad mas ya la termine,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+67,regular ni me gusto mucho ni me disgusto,Neutral,Out of context,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+68,creo q no funciona para mi,Demotivation,Frustration,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+69,normalazo hice la tarea rapido y listo,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+70,ya me kiero ir a mi casa,Demotivation,Out of context,Out of context,Out of context,Mayoría absoluta (3/4),Out of context,Neutral
+71,hice los pasos y acabe sin sentir nada,Neutral,Out of context,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+72,estoy  perdido no se ni x donde empezar,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+73,siento q si estoy preparado para el examen final,Comprehension,Out of context,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+74,no me gusta la carrera,Demotivation,Neutral,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Neutral
+75,no me quedo del todo claro el tema de hoy,Confusion,Comprehension,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Confusion
+76,tengo mucha hambre y ya kiero ir a almorzar pero antes keria dejar esto listo y no puedo xq no entiendo si el resultado va en porcentaje o en decimal,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+77,estuvo x la actividad,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+78,me perdi cuando empezo con los ejemplos dificiles,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+79,mi gato se subio al teclado y me borro la mitad del avance me dio una rabia terrible y encima estaba confundido con las variables pero lo volvi a armar tranki y ahi me di cuenta de como funcionaba todo ya entendi,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+80,pffffffffff,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+81,al principio me daba flojera pero intente hacer el primer punto y me kede trabado no entiendo q formula corresponde a este caso tengo muchas dudas,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+82,q aburrido la vdd no le encuentro sentido a esto,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+83,todo piola no tengo mucho k decir la vdd,Neutral,Out of context,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+84,"tengo incertidumbre, como q dificil y facil entonces no se",Confusion,Out of context,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Confusion
+85,no me genero nada ni estres ni alegria solo lo hice,Neutral,Frustration,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+86,esta  lento mi wifi hoy,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+87,normal ps como siempre,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+88,puras trabas en la actividad me dio mas rabia k otra cosa,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+89,una clase super normal,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+90,normal como cualquier otro dia de la semana,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+91,ni bien ni mal ahi pasando la hora,Neutral,Out of context,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+92,me compre un cafe pero ya se enfrio,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+93,me da mucha colera no poder resolverlo solo,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+94,"Lo que si debo comprender es q una de las cuantas tareas, estuvo dificl pero yo domino el tema asi que para mi es facil",Comprehension,Neutral,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+95,pucha me confundi con los pasos k explico el profe,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+96,me gusta el futbol,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+97,siento k toy perdiendo el tiempo aca la vdd,Demotivation,Out of context,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+98,todo claro ya no tengo preguntas,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+99,una clase mas del monton todo normal,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+100,ya me hartee de este curso siempre lo mismo,Demotivation,Neutral,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Frustration
+101,la vdd hoy entre sin ganas con una flojera terrible xq me dormi a las 3 am viendo una serie y pense q no iba a entender nada pero kuando empezo la practica me puse las pilas y x fin comprendi como funciona la bendita formula,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+102,me quedo clarito como funciona la funcion,Comprehension,Out of context,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+103,me siento  estresado x el tiempo pero lo peor es q ni siquiera entiendo la consigna del trabajo dice una cosa arriba y otra abajo estoy  confundido,Confusion,Frustration,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Neutral
+104,al arrancar la sesion dije ya jale este curso no entiendo nada y cero animos de seguir pero menos mal pregunte mis dudas al final y con la explicacion extra me kedo super claro ya se hacerlo solo,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+105,me quede picado xq no me dio el tiempo para terminar la pregunta,Frustration,Out of context,Frustration,Frustration,Mayoría absoluta (3/4),Frustration,Frustration
+106,aah ya vi como era esta  facil kuando le agarras el truko,Comprehension,Out of context,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+107,al comienzo intente seguir el ritmo pero hablaban de cosas tan lejanas a lo q me gusta q me desconecte total no me interesa para nada,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+108,la primera clase no lo entendi mucho,Confusion,Comprehension,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Confusion
+109,me da igual este curso no me da ganas de hacer nada,Demotivation,Frustration,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+110,estuvo normal la vdd no me quejo,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+111,al comienzo me perdi un poco pero no me dio ni rabia ni nada simplemente deje de intentar xq no le encuentro sentido a esta asignatura,Demotivation,Frustration,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+112,ojala mañana haga sol,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+113,me aburre demasiado la forma en q dan la clase,Demotivation,Neutral,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+114,no se nada que decir,Neutral,Out of context,Out of context,Out of context,Mayoría absoluta (3/4),Out of context,Neutral
+115,al inicio me dio flojera empezar pero me puse a hacerlo en serio y ahora estoy super estresado xq llevo mil intentos y sigo atorado en el mismo punto,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+116,hoy entre con toda la actitud a la sesion pero el profe lee puras diapositivas aburridas y me apague total q flojera tener q hacer esta tarea sin sentido,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+117,sin emociones fuertes solo termine lo q tocaba hacer,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+118,como sacarse un pepino del culo,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+119,como meterse un pepino en el culo?,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+120,me siento neutral no me afecto en nada,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+121,no le encuentro sentido a seguir esforzandome tanto,Demotivation,Out of context,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+122,me robaron mi mochila,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+123,mi pantalon se ha roto en la misma clase,Out of context,Neutral,Out of context,Out of context,Mayoría absoluta (3/4),Out of context,Neutral
+124,estuve luchando con el codigo como una hora con ganas de tirar la laptop x la ventana xq no corria nada pero descubri donde estaba el fallo y a partir de ahi entendi toda la estructura  facil,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Neutral
+125,k quieres,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+126,xdddddddddd,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+127,no me queda claro el objetivo del ejercicio,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+128,me estrese demasiado xq explicaban  rapido y no me daba el tiempo,Frustration,Neutral,Frustration,Frustration,Mayoría absoluta (3/4),Frustration,Frustration
+129,ojala no haiga trafico cuando salga,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+130,me da impotencia hacer todo igual y q no funcione,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+131,voy a beber y enloquecer,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+132,mi gato tiro un vaso de agua en la mesa,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+133,k feo se siente no poder acer nada x mas q lo intento,Frustration,Out of context,Frustration,Frustration,Mayoría absoluta (3/4),Frustration,Frustration
+134,ps ahi nomas cumpliendo,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+135,Wbadas enseñana cuando chucha voy a usar una ota integral triple en xyz crj,Demotivation,Out of context,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+136,estoy super estresado siento q voy a jalar,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+137,k bien explicaron oy si le halle sentido a todo,Comprehension,Neutral,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+138,me siento igual q antes de empezar,Neutral,Out of context,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+139,al principio pense q ya habia entendido todo super bien xq el primer ejemplo estaba facil pero kuando pusieron el ejercicio real me kede en blanco no se ni de donde salieron esos numeros,Confusion,Neutral,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Confusion
+140,ya le entendi al codigo por fin corrio,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+141,me acorde de un chiste malisimo de hace dos años y me dio risa,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+142,tengo mucha hambre ya kiero q sea hora de almorzar,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+143,tmbn llegue tarde,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+144,me dormi a la mitad de la clase no me motiva en nada el tema,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+145,kiero q llegue el viernes para dormir todo el dia,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+146,el profe no repite,Out of context,Neutral,Demotivation,Out of context,Mayoría simple (2/4),Out of context,Confusion
+147,tengo q recargar mi tarjeta del bus,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+148,no entendi nada de la segunda parte,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+149,me desespere feo xq no entendia ni mierda de lo k habia k hacer,Frustration,Neutral,Frustration,Frustration,Mayoría absoluta (3/4),Frustration,Frustration
+150,no cacho ni pio de lo q dijo al final,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+151,quiero cambiarme de carrera,Demotivation,Neutral,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Neutral
+152,no senti nada marcado la verdad,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+153,el ejemplo del profe lo entendi al toque pero en la tarea vienen letras en vez de numeros y me bloquee no entiendo como se despeja eso,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+154,sin comentarios todo normal en la clase de hoy,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+155,"si se deja entender el curso, es de los mejores mi profe",Comprehension,Neutral,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+156, aburrida la clase de oy no me motivo para nada,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+157,alguien sabe a q hora cierra la cafeteria,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+158,hoy me levante con el pie izquierdo todo me salia mal y encima no entendia nada de la clase pero despues de practicar un rato por fin le agarre el truco y kedo  claro,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Neutral
+159,intente poner de mi parte pero me gano la frustracion k horrible,Frustration,Out of context,Frustration,Frustration,Mayoría absoluta (3/4),Frustration,Frustration
+160,me da mucha impotencia ver q todos acaban y yo no,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+161,no entiendo muchas cosas,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+162,estaba super confundido con tantos datos mezclados pense q nunca iba a entender este capitulo pero kuando lo ordene en una tabla todo cobro sentido y ya entendi al toque,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+163,tenia cero motivacion para esta materia xq la sentia  pesada pero hoy por fin logre entender la base de todo y hasta me dieron ganas de seguir practicando,Comprehension,Neutral,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Confusion
+164,normalito hice los ejercicios y termine,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+165,saludos desde mi casa,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+166,q impotencia no saber como arreglar este error,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+167,se me rompio el lapicero y me manche la mano,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+168,ayer me kede jugando valorant hasta las 3 am,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+169,me dio mucha colera equivocarme dos veces seguidas en lo mismo ya no keria saber nada del curso pero un pata me explico mi error y por fin comprendi como se despeja esa parte,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+170,mi gato tiro agua en mi mesa y me distraje limpiando kuando volvi a mirar la pantalla ya estaban en otro tema y ahora no entiendo absolutamente nada de lo q estan haciendo,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+171,sii entendi todo lo q explico el inge,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+172,un compañero me paso la solucion y ya entendi como era pero ni asi me dan ganas de terminar el informe siento q no avanzo en la carrera,Demotivation,Comprehension,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+173,pense q este tema era papa xq se parecia al anterior pero kuando intente resolverlo me salieron otros resultados nada q ver y ahora estoy  confundido no se q hice mal,Confusion,Frustration,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Demotivation
+174,q estresante es cuando nada te cuadra,Frustration,Out of context,Frustration,Frustration,Mayoría absoluta (3/4),Frustration,Frustration
+175,kedo clarito el procedimiento paso a paso,Comprehension,Out of context,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+176,hola como estan todos,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+177,hoy vine a clase solo por la asistencia nada mas,Demotivation,Neutral,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+178,qwerty 123 prueba,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+179,me duele la panza x comer mucho aji ayer,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+180,ni fu ni fa estuvo ahi,Neutral,Out of context,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+181,entendi al principio pero al final ya no supe q paso,Confusion,Comprehension,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Confusion
+182,ya se como resolver este tipo de ejercicios,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+183,tengo dudas con el ejercicio 3 no se si lo hize bien,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+184,kiero comer ceviche urgente,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+185,el amigo esta haciendo bulla con un taladro y yo aki estresadisimo xq no me sale el calculo final ya me arte me rindo por hoy q impotencia,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Comprehension
+186,no me quedo claro la diferencia entre los dos conceptos q explicaron,Confusion,Comprehension,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Confusion
+187,ese era mi fuerte,Comprehension,Out of context,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+188,no tengo motivacion para terminar este trabajo,Demotivation,Out of context,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+189,la verdad me desmotiva el profesor que tengo,Demotivation,Neutral,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+190,regular nomas ni tan bien ni tan mal,Neutral,Out of context,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+191,gndfkgnkfdjgkfdg,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Demotivation
+192,cero ganas de estudiar hoy estoy  apagado,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+193,no me salio ni un solo ejercicio q rabia m dio,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+194,mi hermano estuvo gritando todo el rato y me desconcentre ahora estoy mirando el ejercicio y no entiendo xq se elimina esa parte de la ecuacion,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+195,ya me canse de intentarlo me rindo por hoy q rabia,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+196,alguien vende una calculadora cientifica,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+197,ahora si veo el patron esta  facil,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+198,"no entiendo las encuestas que hacen, me toman mucho tiempo y es perdida de tiempo, algun dia me entendan seguramente",Out of context,Confusion,Out of context,Out of context,Mayoría absoluta (3/4),Out of context,Comprehension
+199,mmm regular todo tranqui sin nada raro,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+200,sin pena ni gloria la clase de hoy,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+201,por finnnnn entendi la formula no era tan difisil,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+202,no entendi muy bien para que sirve todo esto en la vida real,Confusion,Comprehension,Demotivation,Confusion,Mayoría simple (2/4),Confusion,Confusion
+203,mañana es cumple de mi primo y vamos a hacer parrilla,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+204,estuvo equis la actividad ni fu ni fa,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Frustration
+205,normalito haciendo las cosas,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+206,normal ps ya termine,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+207,me frustra demasiado equivocarme en lo mismo siempre,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+208,q estres tan horrible me duele hasta la cabeza,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+209,nada fuera de lo comun una sesion mas,Neutral,Out of context,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+210,me siento  frustrado x mas q estudio no me sale,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+211,entiendo todo,Comprehension,Out of context,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+212,estoy volando en este tema no agarro una,Confusion,Neutral,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Confusion
+213,el profe no aparecio a la clase,Out of context,Neutral,Out of context,Out of context,Mayoría absoluta (3/4),Out of context,Neutral
+214,me quede volando cuando pasaron a la siguiente diapositiva,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+215,todo normal la vdd ni fu ni fa,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+216,entendi bien los pasos q hay q seguir,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+217,estoy al borde de llorar de la colera con esta tarea,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+218,Cómo seguir a carro en inglés ya voy,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+219,me quedo clarisimo todo el tema de hoy,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+220,al principio me confundi luego me explicaron y ya pero sigo sintiendo q esto no sirve en la vida real me da mucha pereza hacerlo,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+221,"la profesora me gusta gaaaa, encuessta anonima",Out of context,Neutral,Out of context,Out of context,Mayoría absoluta (3/4),Out of context,Neutral
+222,no siento nada,Neutral,Out of context,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+223,entendi al 100% la logica detras del problema,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+224,solo hice lo q pidio el profe y ya,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+225,kiero adoptar un perrito,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+226,q buena cancion esta sonando en la radio,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+227,me pikaron los zancudos toda la noche,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+228,estoy super frustrado no avanzo ni un milimetro,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+229,"no me imporrta este curso, lo llevare en verano",Demotivation,Neutral,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+230,no se si lo q hice esta bien o mal estoy perdido,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+231,estuvo bien a secas,Neutral,Out of context,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+232,estoy  estresado con este tema no me sale ni una,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+233,me compre unos audifonos nuevos suenan god,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+234,me siento neutral respecto a la clase,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+235,explicaron muy rapido y me enrede en la mitad de la clase,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+236,entendi al toque los pasos k habia k hacer hoy,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+237,normal ps no hay mucho q contar,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+238,kiero vacaciones yaaa,Demotivation,Out of context,Out of context,Out of context,Mayoría absoluta (3/4),Out of context,Neutral
+239,no hubo nada diferente hoy todo normal,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+240,primero pense q ya habia entendido todo pero kuando intente hacer el segundo caso me confundi feo y me dio impotencia sin embargo segui probando paso a paso y por fin le di al clavo ahora si kedo clarisimo todo el tema,Comprehension,Frustration,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+241,ya me tiene harto este tema de verdad,Demotivation,Neutral,Demotivation,Frustration,Mayoría simple (2/4),Demotivation,Frustration
+242,me agrada como propone los ejemplos el profe,Comprehension,Neutral,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+243,komo se hace cuando el numero es cero?? no entendi,Confusion,Comprehension,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Confusion
+244,me dio una peresa enorme terminar el ejercicio,Demotivation,Neutral,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+245,jajajajaja xdxdxd,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+246,ahora si tiene sentido todo lo de la clase pasada,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+247,al principio de la clase no entendia ni papa estaba  frustrado xq el profe hablaba bien rapido y encima mi perro no dejaba de ladrar afuera pero despues mi pata me paso sus apuntes y me explico con peras y manzanas y ahi si la capte al toque ya me salio el ejercicio,Comprehension,Frustration,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Frustration
+248,aahhh con razon salia eso ya entendi el xq,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+249,q rabia me da cuando se traba todo y pierdo el avance,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+250,no entienndo nada,Confusion,Out of context,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Confusion
+251,ps bien supongo hice lo q habia q hacer,Neutral,Out of context,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+252,el profe no vino,Out of context,Neutral,Out of context,Out of context,Mayoría absoluta (3/4),Out of context,Neutral
+253,ya capte como se aplica en la vida real,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+254,estube bien ni muy dificil ni muy facil,Neutral,Out of context,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+255,ya entendi la estructura completa,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+256,todo iba bien hasta q mencionaron los casos negativos ahi me perdi total y ya no supe como seguir el resto de la actividad estoy  confundido,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Demotivation
+257,ya habia terminado pero se cerro el formulario antes de enviar y se borro todo lo q escribi q rabiaaa no lo voy a volver a hacer,Frustration,Out of context,Frustration,Frustration,Mayoría absoluta (3/4),Frustration,Frustration
+258,siii ya pude resolverlo sin mirar la guia,Comprehension,Neutral,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+259,no me keda claro xq se usa ese metodo y no el otro,Confusion,Comprehension,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Confusion
+260,hice la actividad x cumplir pero sin sentirme mal,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+261,estoy viendo tiktoks mientras hago esto,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+262,tengo q ir a la cancha,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+263,me compre un chocolate pero se derritio en mi mochila,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+264,estube batallando como una ora y no me salio ni un puto paso,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+265,me kedo super claro todo lo q vimos en clase,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+266,q aburrido estuvo todo me dormia en la silla,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+267,no entendi la ultima parte xd me kede  perdido,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+268,ya me canse de probar mil formas y ninguna da,Frustration,Out of context,Frustration,Frustration,Mayoría absoluta (3/4),Frustration,Frustration
+269,crei q era cuestion de seguir los pasos de memoria pero cambiaron el orden de los datos y me perdi feo no entiendo q hacer primero,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+270,no le veo futuro a esto q estamos estudiando,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+271,me gusta como explica y ejemplifica el profe,Comprehension,Neutral,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+272,zzz nada interesante,Demotivation,Out of context,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Neutral
+273,tengo mucha hambre no he almorzado x terminar esto y encima no me cuadra por ningun lado q colera hacer todo el proceso largo para q este mal,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+274,primero me confundi con los nombres de las funciones y me estrese xq no compilaba pero revise la documentacion un toque y por fin comprendi como se conectan entre si,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+275,se me cayo el celular en la cara recien,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+276,siento q estoy perdiendo el tiempo aki,Demotivation,Out of context,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+277,"no me importa nada los cursos, solo estoy porque quiero aprobar el curso",Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Neutral
+278,al inicio me frustre xq no encontraba el archivo ya lo encontre pero igual estoy  perdido no entiendo como se interpreta el grafico final,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Frustration
+279,zzzzzzzzzzzzzzzz,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+280,siento q estoy en piloto automatico sin ganas,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+281,no me queda claro para q sirve esa funcion,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+282,ya kiero tirar la compu por la ventana no compila,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+283,me costo mucho el problema,Frustration,Out of context,Frustration,Confusion,Mayoría simple (2/4),Frustration,Frustration
+284,no le halle sentido a la practica me dio  impotencia,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+285,mi gato esta durmiendo  rico en mi cama y yo aki frente a la compu haciendo cosas por obligacion no siento ninguna emocion ni interes por aprender esto,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Comprehension
+286,me pierdo en la explicacion,Confusion,Neutral,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Confusion
+287,se fue la luz en mi cuadra hace un rato,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+288,"a veces siento que no puedo comprender la manera, otras veces si, pero como a la vez que no, el mundo es indiferente",Confusion,Neutral,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Demotivation
+289,q colera llevo dos horas intentando y sigue dando error,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+290,ya ni ganas me dan de intentar acer nada de esto,Demotivation,Out of context,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Demotivation
+291,hoy vine a clases solo x la asistencia tenia sueño hambre y cero interes pero el tema resulto estar chevere y al terminar la actividad me di cuenta q entendi super bien como aplicar todo,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+292,no entendi bien como se despeja esa parte,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+293,todo neutro ni me alegro ni me estrese,Neutral,Out of context,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Neutral
+294,no entendi bien la consigna q hay q hacer exactamente,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+295,q tema tan aburrido no me atrapa en lo absoluto,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+296,q calor hace hoy en mi cuarto no me concentro,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+297,me confundi al principio me dio colera despues y al final simplemente me rendi ya no me importa aprobar o jalar esta materia me tiene sin cuidado,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+298,normal ps ahi vamos,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+299,estoy desganado como nunca hoy,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+300,xd una clase mas no me dio ninguna emocion en verdad,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+301,normal no hubo nada q me llamara la atencion,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+302,q colera hacer todo el proceso largo para q este mal,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+303,ya me quedo claro el concepto principal,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+304,pense q me iba a gustar esta especialidad pero cada clase me desmotiva mas siento q no tengo rumbo ni ganas de seguir con esto,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+305,kedo clarisimo el ejercicio ya se como hacerlo solo,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+306,cero ganas de seguir viendo este tema  aburrido,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+307,al inicio me dio colera q se fuera la luz en mi casa y me perdi 15 minutos kuando volvi trate de seguir el hilo pero no entiendo nada estoy completamente perdido,Confusion,Frustration,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Confusion
+308,ps normal q te digo jajaja,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+309,q estres por dios no entiendo xq no me sale,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+310,al inicio estaba  activo participando pero nos dejaron una tarea larguisima y absurda q me kito todas las ganas de vivir,Demotivation,Neutral,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Frustration
+311,hoy me puse ropa comoda prepare mi escritorio todo bonito para estudiar bien y termino super frustrado xq esta practica es una tortura,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+312,normalito nomas,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+313,no siento interes en la clase estuvo  aburrida,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+314,por fin comprendi como se conecta todo,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+315,estoy dudando de todo lo q puse no entendi bien,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+316,q rabia me equivoque en una tonteria y malogre todo,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+317,no capto todavia como se relacionan las variables,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+318,todo bien todo correcto sin emocion,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+319,me quedo callado con mis dudads,Confusion,Out of context,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Confusion
+320,me dio rabia equivocarme al inicio asi q borre todo para empezar bien pero ahora ni siquiera entiendo como plantear el inicio del problema,Confusion,Frustration,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Confusion
+321,komo asi?? de donde salio ese numero no cacho,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+322,me da igual si me sale bien o mal ya no me importa,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+323,"efectivamente tiene sentido, al principio dude pero ahora ya entiendo el contenido",Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+324,ps normal hice lo q decia la guia,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+325,"curso de relleno, no me importa",Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+326,ya entendi donde estaba mi error anterior,Comprehension,Frustration,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+327,no se q escribir,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Comprehension
+328,hace un calor insoportable mi wifi esta  lento y encima este bendito codigo no compila por ningun lado estoy al borde de llorar de la rabia q tengo,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Neutral
+329,estoy  frustrado hoy fue un pesimo dia de clase,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+330,komo q no me cuadra la teoria con el ejercicio,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+331,por fin entendi el tema me siento listo,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+332,me kede colgado en la mitad de la clase,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+333,me quede volando no entendi ni los conceptos ni la practica,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+334,kedo todo claro sin dudas x mi parte,Comprehension,Confusion,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+335,entendi la logica pero a la hora de escribirlo me marca mil fallos q ni existen estoy  enojado con esta actividad no tiene sentido,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Demotivation
+336,al inicio entendi perfectamente lo q habia q hacer pero es tan repetitivo y largo q me aburri a la mitad y lo deje ahi nomas sin ganas,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+337,no entiendo si hay q sumar o multiplicar ahi,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Confusion
+338,me da mucha pereza hacer esta tarea la vdd,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+339,no me causa nada en especial,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+340,me quedo claro ya puedo hacer la tarea tranki,Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+341,k flojera estar aciendo estas cosas no le veo la utilidad,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+342,no entiendo nothing,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Demotivation
+343,nada q decir todo normal,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+344,ya me amargue el dia con esta practica,Frustration,Neutral,Frustration,Frustration,Mayoría absoluta (3/4),Frustration,Frustration
+345,me da igual aprobar o no ya no tengo animos,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+346,q sueño tengo me dormi  tarde,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+347,me compre una hamburguesa doble,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+348,no me siento bien con mi vida,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+349,estuve  aburrido en la teoria pero dije ya en la practica me desquito y resulta q esta  contra dificil no me sale ni el primer paso q estres por dios,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Demotivation
+350,pense q hoy iba a ser una clase diferente pero fue igual de aburrida q siempre estoy  apagado y sin interes en el tema,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Frustration
+351,"por supuesto que si, logre captar a la primera",Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Comprehension
+352,ke feo estar intentando a cada rato y k nada me funcione,Frustration,Out of context,Frustration,Frustration,Mayoría absoluta (3/4),Frustration,Frustration
+353,siento q hago las cosas por obligacion y sin ganas,Demotivation,Demotivation,Demotivation,Demotivation,Unanimidad (4/4),Demotivation,Demotivation
+354,no puedo con esto me supera y me da rabia,Frustration,Frustration,Frustration,Frustration,Unanimidad (4/4),Frustration,Frustration
+355,me confundi feo entre el primer metodo y el segundo me daba impotencia no saber cual usar pero hice dos ejemplos de prueba y ya vi la diferencia clarita ahora si la tengo dominada,Comprehension,Frustration,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+356,no siento nada en especial la verdad todo tranki,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+357,me kede con cara de q paso aki,Confusion,Out of context,Confusion,Confusion,Mayoría absoluta (3/4),Confusion,Confusion
+358,esta lloviendo afuera y suena super bonito,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+359,ok,Out of context,Out of context,Out of context,Neutral,Mayoría absoluta (3/4),Out of context,Neutral
+360,"yo no deberia estar aqui, solo agarre la carrera porq querian q estudie en ilo, pero con la clase si lo entiendo, entonces esto posiblemnte si sea para mi",Comprehension,Neutral,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Neutral
+361,todo normal con los ejercicios,Neutral,Neutral,Neutral,Neutral,Unanimidad (4/4),Neutral,Neutral
+362,estaba re motivado luego me frustre feo xq no cuadraba nada y al final me kede confundido pero ya ni me importa mucho,Demotivation,Frustration,Demotivation,Confusion,Mayoría simple (2/4),Demotivation,Demotivation
+363,pense q habia comprendido pero me perdi un poco igual no me dio rabia solo me dio sueño y normal nomas,Neutral,Frustration,Neutral,Neutral,Mayoría absoluta (3/4),Neutral,Confusion
+364,me dio colera al inicio luego lo entendi mas o menos pero volvi a dudar y al final me dio pereza seguir intentando,Demotivation,Comprehension,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Comprehension
+365,no entiendo si lo capte o no xq a veces siento q si y a veces siento q no y ya me canse de pensar en eso,Confusion,Confusion,Confusion,Confusion,Unanimidad (4/4),Confusion,Demotivation
+366,me confundi con el tema pero luego lo entendi un poco y despues me aburrio y me frustro al mismo tiempo no se como describirlo,Frustration,Comprehension,Confusion,Frustration,Mayoría simple (2/4),Frustration,Demotivation
+367,no se si estoy confundido o frustrado o desmotivado xq entendi un poco pero no me salio y ya me dio flojera,Demotivation,Frustration,Demotivation,Demotivation,Mayoría absoluta (3/4),Demotivation,Comprehension
+368,me dio flojera hacer la actividad pero luego entendi un poco y me confundi y me frustre un rato pero ya paso,Frustration,Comprehension,Neutral,Neutral,Mayoría simple (2/4),Neutral,Demotivation
+369,estaba confundido y frustrado pero luego entendi un poco y al final me dio pereza y ya no supe ni q onda,Demotivation,Comprehension,Confusion,Demotivation,Mayoría simple (2/4),Demotivation,Frustration
+370,estaba re confundido con el tema luego me frustre feo xq no salia y despues me dio flojera seguir pero al final ya entendi un poco o eso creo,Comprehension,Frustration,Confusion,Confusion,Mayoría simple (2/4),Confusion,Comprehension
+371,me confundi y me dio rabia luego me dio pereza pero mi gato se acaba de echar encima de mi cuaderno,Out of context,Frustration,Out of context,Demotivation,Mayoría simple (2/4),Out of context,Neutral
+372,me confundi me dio colera y me desmotive pero se me acaba de ir el internet asi q ya ni modo,Out of context,Frustration,Out of context,Demotivation,Mayoría simple (2/4),Out of context,Neutral
+373,estaba frustrado y sin ganas pero me acorde de un chiste malisimo y me dio risa de la nada,Out of context,Frustration,Out of context,Demotivation,Mayoría simple (2/4),Out of context,Neutral
+374,ENCUESTA NO SIRVE,Out of context,Neutral,Out of context,Out of context,Mayoría absoluta (3/4),Out of context,Comprehension
+375,"ESPERO QUE SIRVA MIS COMENTARIOS, SI ENTENDI TODO",Comprehension,Comprehension,Comprehension,Comprehension,Unanimidad (4/4),Comprehension,Neutral
+376,COMPRENDIENDO SIEMPRE LAS CLASES DE MI PROFE,Comprehension,Neutral,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
+377,ES MEJOR SABER DE TODO ANTES QUE NADA,Out of context,Out of context,Out of context,Out of context,Unanimidad (4/4),Out of context,Neutral
+378,SOY MUY BUENO CON EL CURSO,Comprehension,Neutral,Comprehension,Comprehension,Mayoría absoluta (3/4),Comprehension,Comprehension
